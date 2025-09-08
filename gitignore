@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints/
+.env
+.venv/
+venv/
+.env.*
+
+# Data & datasets
+data/
+dataset/
+!dataset/*.README
+*.inter
+*.dataset
+*.jsonl
+*.csv
+
+# Models & caches
+models/
+logs/
+*.pt
+*.bin
+*.safetensors
+huggingface/
+.cache/
+~/.cache/
+
+# Local model dirs
+llama_models/
+t5-base-local/
+
+# OS
+.DS_Store
+Thumbs.db

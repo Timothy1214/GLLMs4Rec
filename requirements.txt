@@ -1,0 +1,16 @@
+# Minimal, reproducible environment
+# Baselines
+recbole
+# Core
+torch==2.1.2
+transformers==4.39.3
+peft==0.11.1
+datasets==2.18.0
+accelerate==0.28.0
+bitsandbytes==0.43.1
+sentencepiece
+# Utils
+pandas
+numpy
+tqdm
+matplotlib
